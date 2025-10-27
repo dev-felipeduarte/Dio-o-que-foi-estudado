@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudos de HTML</title>
+
+    <!-- css -->
+     <link rel="stylesheet" href="assets/css/reset.css">
+     <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <h1 id="inicio">Entendendo a fundo o HTML</h1>
+    <div class="menu">
+        <ul class="menu_list">
+            <li><a href="#formatacoes">Formatações</a></li>
+            <li><a href="#midia">Mídias</a></li>
+            <li><a href="#formularios">Formulários</a></li>
+            <li><a href="#tabelas">Tabelas</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section>
+            <h2 id="formatacoes">Formatações</h2>
+            <a class="button_back" href="#inicio">Voltar</a>
+            <p>
+                No HTML possuimos várias tags que podem ser utilizadas para fazer a nossa formatação de texto, cada uma já vem com uma pré configuração que destaca cada uma delas. Vamos listar as principais.
+            </p> <br>
+
+            <li>h1 até o h6 (Marcação para títulos);</li>
+            <li>Tag "p" para criação de parágrafo;</li> <br>
+
+            <p>
+                Mas claramente podemos ter mais opções para cada item listado, podendo deixar em negrito, itálico e afins. Veremos eles das seguintes maneiras:
+            </p> <br>
+
+            <li>Tag "b" permitir o texto ficar em negrito;</li>
+            <li>Tag "strong" deixa o texto também em negrito, porém, com uma ênfase maior;</li>
+            <li>Tag "i" permitir o texto ficar em itálico;</li>
+            <li>Tag "u" para colocar um underline;</li>
+            <li>Tag "mark" para fazer uma marcação no texto;</li>
+            <li>Tag "blockquote" para colocar citações ou textos explicativos;</li>
+            <li>Tag "div" para separar trechos de códigos em blocos;</li>
+            <li>Tag "span" Permite editar uma parte do texto selecionado de forma diferente sem afetar o resto;</li> <br>
+        </section>
+
+        <section>
+            <h2 id="midia">Mídias</h2>
+            <a class="button_back" href="#inicio">Voltar</a> <br><br>
+            <h3>Imagens</h3>
+            <p>
+                Possivelmente uma das mais usadas nos sites é as tags de imagens que sempre serárepresentada pela tag <b>img</b>. Ela nos permite adicionar imagens ao nosso HTML por meio de pesquisa <b>src</b> (search), onde podemos colocar tanto uma foto local do nosso computador, quanto imagens da internet por meio da url. Mesmo sendo uma imagem, podemos estilizar ela com tamanho variados, bordas, sombras e muito mais pelo CSS.
+            </p> <br>
+            <h3>Audio e Video - O futuro da Embeds</h3>
+            <a class="button_back" href="#inicio">Voltar</a>
+            <p>
+                Para complementar o nosso HTML, podemos utilizar as tags de mídias que foram se atualizando ao longo do tempo. Antigamente era comum utilizarmos a tag "embeds", porém ao longo do tempo onde se foi atualizando os navegadores e a tecnologia, essa tag começou a se tornar obsoleta e os navegadores a não reconhecer ela muito bem. Hoje em dia ainda é possível utilizar mesmo não sendo o padrão, ela foi subistituida pelas tags "audio" e "video".
+            </p>
+            <p>
+                A vantagem de se utilizar as tags Video e Audio, se da pela semântica mais compreensivel de se identificar. Hoje ao olhar para um código e ver essas tags mais novas, você já saberá identificar do que aquilo se trata, diferente da Embed que tinha que verificar no código se era um áudio ou vídeo. Assim como na tag de imagem, o mecanismo de busca se da pela propriedade <b>src</b>.
+            </p> <br>
+        </section>
+
+        <section>
+            <h2 id="formularios">Formulários</h2>
+            <a class="button_back" href="#inicio">Voltar</a>
+            <p>
+                No HTML podemos criar formulários de diversas maneiras e assim como as formatações básicas do HTML, temos as tags básicas voltadas para formulário. Nelas podemos escolher se gostariamos de um campo com texto, números, datas e afins.
+            </p> <br>
+            <h3>form</h3>
+            <p>
+                Essa tag indica que estamos iniciando um formulário, recebe como principais atributos method que recebe como valor o método http que esse formulário irá executar (get, post) e action que especifica para onde enviar os dados do formulário quando um formulário é enviado.
+            </p> <br>
+            <h3>input</h3>
+            <p>
+                É um campo para que o usuário ou usuária possa inserir algum texto, data, número, cor, etc. possui como principais atributos type, que recebe como valor o tipo do input. 
+                <br>
+                A tag em um formulário HTML é um elemento usado para criar campos de entrada interativos, nos quais as pessoas usuárias podem inserir dados.
+                <br>
+                Esta tag é essencial para a construção de formulários web. Ela pode ser usada para criar vários tipos de campos de entrada, dependendo do valor do atributo type especificado.
+            </p> <br>
+            
+            <li><b>text:</b> cria um campo de texto simples, onde é possível inserir texto livremente.</li>
+            <li><b>password:</b> cria um campo de senha, onde os caracteres digitados são ocultos.</li>
+            <li><b>checkbox:</b> cria uma caixa de seleção que permite selecionar uma ou mais opções.</li>
+            <li><b>radio:</b> cria botões de rádio, onde é possível selecionar apenas uma opção de um grupo de opções.</li>
+            <li><b>submit:</b> cria um botão de envio que permite que as pessoas usuárias enviem o formulário.</li>
+            <li><b>file:</b> cria um campo de seleção de arquivo, que permite enviar arquivos para o servidor.</li>
+            <li><b>email, number, date, entre outros:</b> tipos específicos de campos de entrada que fornecem validação e funcionalidades específicas para tipos de dados comuns.</li> <br>
+    
+            <h3>textarea</h3>
+            <p>
+                Representa uma caixa de texto, útil quando você quer permitir à pessoa usuária informar um texto extenso em formato livre, como um comentário ou formulário de retorno.
+            </p> <br>
+    
+            <h3>button</h3>
+            <p>
+                Um botão clicável, que possui como principais atributos <b>type</b>, que caso receba <b>submit</b> como valor e esteja dentro de um formulário, irá submeter o formulário.
+            </p> <br>
+    
+            <h3>label</h3>
+            <p>
+                Veremos agora o que é label HTML, uma tag muito importante para os campos de formulários.
+                <br>
+                Ela especifica qual o “rótulo” do input (a que se refere o input, como, por exemplo, envolvê-la em um texto “Nome completo”), e ajuda na experiência do usuário e usuária durante a utilização e preenchimento do formulário.
+            </p> <br>
+        </section>
+
+        <section>
+            <h2 id="tabelas">tabelas</h2>
+            <a class="button_back" href="#inicio">Voltar</a> <br>
+
+            <p>
+                Tabela é composta de colunas (vertical) e linha (horizontal), onde o cruzamento das duas são chamadas de célula.
+                <br>
+                Vamos sempre utilizar tabelas quando vamos demonstrar dados, pode sim de banco de dados, API, fazer com html puro ou até mesmo junto com o CSS.
+            </p> <br>
+
+            <h3>Tag Table</h3>
+            <p>
+                É a tag que sempre vai iniciar as tabelas, com a semântica : <b>table</b>, podemos estilizar essa tag, possuimos também uma opção chamada cellspacing (dará espaçamento entre as células). Temos o summary que vai dizer o que a tabela se refere e não aparece para o cliente.
+                <br>
+                a tag <b>tr</b> abre uma linha e a tag <b>td</b> abre uma coluna.
+            </p> <br>
+
+            <h3>Tag tr</h3>
+            <p>
+                É a mais fácil de entender, é chamada de table row. Tem um estilo de CSS que podemos ficar que ficará bem bonito que é um pseudo elemento chamado “nth-child”.
+            </p> <br>
+
+            <h3>Tag td e th</h3>
+            <p>
+                A tag <b>th</b> vai identificar qual é o cabeçalho, o ideal a ser feito é colocar o nome da coluna o mais curta possível, mas deixando bem especificado o que a coluna quer no title.
+            </p> <br>
+
+            <h3>Tags auxiliares</h3>
+            <p>
+                Possuimos três tag para organizar as nossas tabelas, sendo elas:
+            </p> <br>
+
+            <li>theader;</li>
+            <li>tbody;</li>
+            <li>tfoot;</li>
+        </section>
+    </main>
+</body>
+</html>
